@@ -35,7 +35,7 @@
     "@ngrx/store": "^18.1.1",
     "@ngrx/store-devtools": "^18.1.1",
     "@ngx-translate/core": "^15.0.0",
-    "@svgdotjs/svg.filter.js": "^3.0.8",
+    "@svgdotjs/svg.filter.js": "^3.0.10",
     "@svgdotjs/svg.js": "^3.2.4",
     "@svgdotjs/svg.panzoom.js": "^2.1.2",
     "@tinymce/tinymce-angular": "^8.0.1",
