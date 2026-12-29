@@ -2390,12 +2390,11 @@
   dependencies:
     "@svgdotjs/svg.js" "^3.0.16"
 
-"@tinymce/tinymce-angular@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@tinymce/tinymce-angular/-/tinymce-angular-8.0.1.tgz#a17b4a5bef87d563e63dc442ffeb4b82d2137da3"
-  integrity sha512-m0/ne5nL00YeZ7wCyhBVwKUbvS8fQZ+S+T5pinqTIqTUKpcfIC2+BIKqzUpS+niiRCowFoZl5eVlI5zdFN9/0A==
+"@tinymce/tinymce-angular@^9.1.2":
+  version "9.1.2"
+  resolved "https://registry.yarnpkg.com/@tinymce/tinymce-angular/-/tinymce-angular-9.1.2.tgz#2ae15e28d48945baf5099b2156d4b2798047c89c"
+  integrity sha512-15O3vECy+12Ftjt0/Mh17QbXmFTEHqvvpkrFNuvGYqL59IxvVD1W324r7Eu1h0j8fXsUzCyKOmlWhE1OPxcUEQ==
   dependencies:
-    tinymce "^7.0.0 || ^6.0.0 || ^5.5.0"
     tslib "^2.3.0"
 
 "@tsconfig/node10@^1.0.7":
@@ -9375,7 +9374,7 @@ tinyexec@^0.3.0:
   resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-0.3.0.tgz#ed60cfce19c17799d4a241e06b31b0ec2bee69e6"
   integrity sha512-tVGE0mVJPGb0chKhqmsoosjsS+qUnJVGJpZgsHYQcGoPlG3B51R3PouqTgEGH2Dc9jjFyOqOpix6ZHNMXp1FZg==
 
-tinymce@6.8.5, "tinymce@^7.0.0 || ^6.0.0 || ^5.5.0", tinymce@~6.8.5:
+tinymce@6.8.5, tinymce@~6.8.5:
   version "6.8.5"
   resolved "https://registry.yarnpkg.com/tinymce/-/tinymce-6.8.5.tgz#aa9a711c4e0b59d506dd281bade857d35a7b3c59"
   integrity sha512-qAL/FxL7cwZHj4BfaF818zeJJizK9jU5IQzTcSLL4Rj5MaJdiVblEj7aDr80VCV1w9h4Lak9hlnALhq/kVtN1g==
