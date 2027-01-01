@@ -67,8 +67,7 @@ compose stacks, builds + tests the versioned API layer, and builds the web
 
 The full API production image (complete ThingsBoard Maven package, 8GB+ RAM /
 30+ min) is intentionally outside CI — build it manually for releases with
-`docker build -f api/Dockerfile --target production ./api`. Dependabot watches
-Docker, Maven (`/api`), npm (`/web`), and GitHub Actions weekly.
+`docker build -f api/Dockerfile --target production ./api`.
 
 ## Known Limitations
 
